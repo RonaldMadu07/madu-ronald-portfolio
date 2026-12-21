@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Backend API illustration</title>
+  <desc id="desc">A backend service diagram showing API routes connected to a movie database.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111820"/>
+      <stop offset="1" stop-color="#202d38"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#293743"/>
+      <stop offset="1" stop-color="#1b252e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="28" fill="url(#background)"/>
+  <rect x="40" y="42" width="720" height="436" rx="18" fill="#11171d" stroke="#384753" stroke-width="2"/>
+  <rect x="40" y="42" width="720" height="58" rx="18" fill="#202a33"/>
+  <path d="M40 82h720v18H40z" fill="#202a33"/>
+  <circle cx="72" cy="71" r="7" fill="#ef625c"/>
+  <circle cx="97" cy="71" r="7" fill="#e9b44c"/>
+  <circle cx="122" cy="71" r="7" fill="#55b978"/>
+  <text x="158" y="77" fill="#d7e0e5" font-family="Arial, sans-serif" font-size="16" font-weight="700">MOVIE API</text>
+  <rect x="70" y="132" width="292" height="292" rx="14" fill="url(#panel)" stroke="#425663"/>
+  <text x="98" y="174" fill="#f1f5f7" font-family="Arial, sans-serif" font-size="19" font-weight="700">REST endpoints</text>
+  <g font-family="Consolas, monospace" font-size="14">
+    <rect x="94" y="196" width="244" height="48" rx="8" fill="#182229"/>
+    <text x="110" y="226" fill="#73d2a0" font-weight="700">GET</text>
+    <text x="157" y="226" fill="#d8e1e6">/api/movies</text>
+    <rect x="94" y="256" width="244" height="48" rx="8" fill="#182229"/>
+    <text x="110" y="286" fill="#73d2a0" font-weight="700">GET</text>
+    <text x="157" y="286" fill="#d8e1e6">/api/movies/{id}</text>
+    <rect x="94" y="316" width="244" height="48" rx="8" fill="#182229"/>
+    <text x="110" y="346" fill="#72b9ed" font-weight="700">POST</text>
+    <text x="157" y="346" fill="#d8e1e6">/api/reviews</text>
+    <circle cx="104" cy="394" r="5" fill="#73d2a0"/>
+    <text x="118" y="399" fill="#a9bac4" font-size="12">Service ready</text>
+  </g>
+  <path d="M375 278h54" stroke="#78909c" stroke-width="3" stroke-dasharray="7 7"/>
+  <path d="M420 268l14 10-14 10" fill="none" stroke="#78909c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(462 162)">
+    <ellipse cx="106" cy="28" rx="92" ry="28" fill="#4a6874"/>
+    <path d="M14 28v152c0 16 41 29 92 29s92-13 92-29V28" fill="#304754"/>
+    <ellipse cx="106" cy="180" rx="92" ry="28" fill="#304754"/>
+    <path d="M14 78c0 16 41 29 92 29s92-13 92-29M14 128c0 16 41 29 92 29s92-13 92-29" fill="none" stroke="#6d8d99" stroke-width="3"/>
+    <ellipse cx="106" cy="28" rx="92" ry="28" fill="none" stroke="#8ab1bc" stroke-width="3"/>
+    <text x="106" y="115" text-anchor="middle" fill="#f1f5f7" font-family="Arial, sans-serif" font-size="17" font-weight="700">MOVIES</text>
+    <text x="106" y="140" text-anchor="middle" fill="#c1d3d9" font-family="Arial, sans-serif" font-size="13">DATABASE</text>
+  </g>
+  <text x="520" y="423" fill="#a9bac4" font-family="Arial, sans-serif" font-size="13">Spring Boot · MongoDB</text>
+</svg>
